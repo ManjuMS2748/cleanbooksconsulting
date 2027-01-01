@@ -74,10 +74,20 @@ const dashboardScreens = {
 const rotationMs = 2200;
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 const tourControllers = new Map();
+const dashboardTour = document.getElementById('dashboard-tour');
+const heroPreview = document.querySelector('.cb-hero-preview');
+const heroImage = heroPreview.querySelector('img');
+const heroPhase = heroPreview.querySelector('small');
+const visibleSurfaces = new Set();
 
 const visibleTours = new IntersectionObserver(entries => {
   for (const entry of entries) {
-    tourControllers.get(entry.target).setVisible(entry.isIntersecting);
+    if (entry.isIntersecting) visibleSurfaces.add(entry.target);
+    else visibleSurfaces.delete(entry.target);
+  }
+  for (const [tour, controller] of tourControllers) {
+    controller.setVisible(visibleSurfaces.has(tour) ||
+      (tour === dashboardTour && visibleSurfaces.has(heroPreview)));
   }
 }, { threshold: 0.35 });
 
@@ -124,6 +134,12 @@ for (const tour of document.querySelectorAll('.cb-tour')) {
     caption.textContent = screen.caption;
     phase.textContent = screen.phase + ' · Sample data';
 
+    if (tour === dashboardTour) {
+      heroImage.src = screen.src;
+      heroImage.alt = screen.alt;
+      heroPhase.textContent = phase.textContent;
+    }
+
     if (select) select.value = key;
     for (const button of picks) {
       if (button.hasAttribute('aria-pressed')) {
@@ -155,6 +171,7 @@ for (const tour of document.querySelectorAll('.cb-tour')) {
   tourControllers.set(tour, {
     pick,
     setVisible(value) {
+      if (visible === value) return;
       visible = value;
       scheduleNext();
     },
@@ -174,7 +191,7 @@ for (const tour of document.querySelectorAll('.cb-tour')) {
   visibleTours.observe(tour);
 }
 
-const dashboardTour = document.getElementById('dashboards');
+visibleTours.observe(heroPreview);
 const dashboardSelector = dashboardTour.querySelector('select');
 const dnActions = document.querySelector('.cb-dn-actions');
 for (const button of dnActions.querySelectorAll('[data-jump]')) {

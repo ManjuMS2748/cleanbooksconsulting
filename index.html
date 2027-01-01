@@ -38,20 +38,26 @@
 
   <title>CleanBooks Consulting | D2C Receivables and AR/AP Reconciliation</title>
   <link rel="stylesheet" href="css/connected-finance.css">
+  <script src="js/client-login-menu.js" defer></script>
   <script src="js/connected-finance.js" defer></script>
 </head>
 <body class="connected-finance">
-  <header class="cb-nav">
+  <header class="cb-nav cb-midnight-header">
     <a class="cb-brand" href="index.html" aria-label="CleanBooks Consulting home"><img src="images/cleanbooks-mark.svg" alt="" width="38" height="25">CleanBooks</a>
-    <nav aria-label="Main navigation">
+    <nav class="cb-main-links" aria-label="Main navigation">
       <a href="#dashboards">Dashboards</a>
-      <a href="#dn-management">DN Management</a>
-      <a href="#payables">Payables Hub</a>
+      <a href="services.html">Services</a>
       <a href="about-us.html">About Us</a>
     </nav>
     <div class="cb-nav-actions">
-      <a class="cb-nav-cta" href="https://dashboard.cleanbooksconsulting.net/login">Receivables login</a>
-      <a class="cb-nav-cta" href="https://ap.cleanbooksconsulting.net/login">Payables login</a>
+      <details class="cb-login-menu">
+        <summary>Client Login</summary>
+        <nav aria-label="Client login options">
+          <a href="https://dashboard.cleanbooksconsulting.net/login?layout=compact">Receivables</a>
+          <a href="https://dashboard.cleanbooksconsulting.net/dn-management?entry=team">DN Management</a>
+          <a href="https://ap.cleanbooksconsulting.net/login">Payables</a>
+        </nav>
+      </details>
       <a class="cb-nav-cta cb-nav-contact" href="contact-us.html">Contact ↗</a>
     </div>
   </header>
@@ -66,13 +72,32 @@
         <div class="cb-ctas"><a class="cb-primary" href="contact-us.html">Discuss your books ↗</a><a class="cb-secondary" href="#dashboards">Explore the dashboards ↓</a>
         </div>
       </div>
-      <div id="dashboards" class="cb-tour" data-frames="lifecycle pod grn debit dn-edit dn-view payments intake review register" aria-label="Receivables to Payables">
+      <a class="cb-hero-preview cb-display" href="#dashboards" aria-label="Explore the dashboard walkthrough">
+        <div class="cb-display-head"><span>Receivables to Payables</span><small>AR · Sample data</small></div>
+        <div class="cb-frame">
+          <img width="1100" height="620" fetchpriority="high" decoding="async" src="images/connected-finance/lifecycle.webp" alt="Invoice lifecycle screenshot with sample data">
+        </div>
+      </a>
+    </section>
+    <section id="dashboards" class="cb-section cb-dashboard-section">
+      <div>
+        <p class="cb-kicker">Dashboard walkthrough</p>
+        <h2>From invoice to cash. From warehouse to accounts.</h2>
+        <p>Choose a screen or watch the tour across Receivables, DN Management, and warehouse Payables.</p>
+        <nav class="cb-workspace-links" aria-label="Workspace sign-in">
+          <b>Sign in to your workspace</b>
+          <a href="https://dashboard.cleanbooksconsulting.net/login?layout=compact">Receivables</a>
+          <a href="https://dashboard.cleanbooksconsulting.net/dn-management?entry=team">DN Management</a>
+          <a href="https://ap.cleanbooksconsulting.net/login">Payables</a>
+        </nav>
+      </div>
+      <div id="dashboard-tour" class="cb-tour" data-frames="lifecycle pod grn debit dn-edit dn-view payments intake review register" aria-label="Receivables to Payables">
         <figure class="cb-display">
           <div class="cb-display-head">
             <span>Receivables to Payables</span>
             <small data-phase>AR · Sample data</small>
           </div>
-          <div class="cb-frame"><img width="1100" height="620" fetchpriority="high" decoding="async" src="images/connected-finance/lifecycle.webp" alt="Invoice lifecycle screenshot with sample data">
+          <div class="cb-frame"><img width="1100" height="620" loading="lazy" decoding="async" src="images/connected-finance/lifecycle.webp" alt="Invoice lifecycle screenshot with sample data">
           </div>
           <figcaption class="cb-screen-copy"><b>Invoice lifecycle</b>
             <span>Trace each invoice from sales through delivery, returns, settlement and bank credit.</span></figcaption>

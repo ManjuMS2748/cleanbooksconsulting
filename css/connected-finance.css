@@ -576,3 +576,327 @@
     font-size: clamp(50px, 5vw, 76px);
   }
 }
+
+
+.connected-finance .cb-midnight-header {
+  background: #091c31;
+  gap: 8px 16px;
+}
+
+.connected-finance .cb-midnight-header .cb-main-links {
+  margin-left: auto;
+  justify-content: flex-end;
+  gap: 4px;
+  font-size: 13px;
+}
+
+.connected-finance .cb-main-links a,
+.connected-finance .cb-midnight-header .cb-nav-contact {
+  padding: 8px 10px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.connected-finance .cb-midnight-header .cb-nav-contact {
+  color: #edf9ff;
+  background: #183a50;
+  border-color: #4f7584;
+  font-weight: 750;
+}
+
+.connected-finance .cb-midnight-header :is(.cb-main-links a, .cb-nav-contact):hover {
+  background: #25475e;
+  text-decoration: none;
+}
+
+.connected-finance .cb-login-menu {
+  position: relative;
+}
+
+.connected-finance .cb-login-menu summary {
+  display: block;
+  padding: 7px 12px;
+  border-radius: 8px;
+  background: #b9efd7;
+  color: #153d2d;
+  font-size: 13px;
+  font-weight: 750;
+  white-space: nowrap;
+  list-style: none;
+  cursor: pointer;
+}
+
+.connected-finance .cb-login-menu summary::-webkit-details-marker {
+  display: none;
+}
+
+.connected-finance .cb-login-menu summary:hover {
+  background: #d4fbe9;
+}
+
+.connected-finance .cb-login-menu summary:focus-visible {
+  outline: 3px solid #358bd1;
+  outline-offset: 3px;
+}
+
+.connected-finance .cb-login-menu[open] nav {
+  position: absolute;
+  z-index: 2;
+  top: calc(100% + 6px);
+  left: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  justify-content: stretch;
+  gap: 5px;
+  width: 172px;
+  padding: 6px;
+  background: #f8fefa;
+  color: #153d2d;
+  border: 1px solid #b8d8cc;
+  border-radius: 6px;
+  box-shadow: 0 10px 26px #061e3259;
+}
+
+.connected-finance .cb-login-menu nav a {
+  display: flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 8px 10px;
+  border: 1px solid #b7d8ca;
+  border-radius: 4px;
+  background: #eaf7ef;
+  text-decoration: none;
+}
+
+.connected-finance .cb-login-menu nav a:hover {
+  background: #d6f1e3;
+  border-color: #9ac9b3;
+  text-decoration: none;
+}
+
+.connected-finance .cb-dashboard-section {
+  display: grid;
+  align-items: center;
+  grid-template-columns: minmax(0, .55fr) minmax(0, 1.25fr);
+  gap: clamp(14px, 4vw, 48px);
+  scroll-margin-top: 16px;
+  background: #eef7fa;
+  border-bottom: 1px solid var(--line);
+}
+
+.connected-finance .cb-workspace-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid #c3dfd4;
+}
+
+.connected-finance .cb-workspace-links b {
+  flex-basis: 100%;
+  color: #204b40;
+}
+
+.connected-finance .cb-workspace-links a,
+.connected-finance .cb-back {
+  padding: 7px 10px;
+  border-radius: 7px;
+}
+
+.connected-finance .cb-workspace-links a {
+  background: #b9efd7;
+  color: #153d2d;
+  text-decoration: none;
+}
+
+.connected-finance .cb-workspace-links a:hover {
+  background: #d4fbe9;
+  text-decoration: none;
+}
+
+.connected-finance .cb-discovery {
+  display: grid;
+  grid-template-columns: minmax(0, .82fr) minmax(0, 1.19fr);
+  align-items: start;
+  gap: clamp(22px, 4vw, 64px);
+  padding: clamp(24px, 5vw, 65px) 4%;
+  background: radial-gradient(ellipse at 18% 7%, #135473, transparent 52%),
+    linear-gradient(132deg, #081b35, #0c413e);
+  color: #f1f9ff;
+}
+
+.connected-finance .cb-discovery h1 {
+  font-size: clamp(34px, 4.5vw, 60px);
+}
+
+.connected-finance .cb-discovery .cb-kicker {
+  color: #9feaca;
+}
+
+.connected-finance .cb-back {
+  display: inline-block;
+  margin-bottom: 16px;
+  border: 1px solid #a9d7e07c;
+  font-size: 13px;
+}
+
+.connected-finance .cb-back:hover {
+  background: #4380ab35;
+}
+
+.connected-finance .cb-discovery-intro > p:not(.cb-kicker),
+.connected-finance .cb-next ol {
+  margin-top: 12px;
+  color: #cde5f0;
+}
+
+.connected-finance .cb-next {
+  border-top: 1px solid #9fd5e25c;
+  margin-top: 22px;
+  padding-top: 16px;
+}
+
+.connected-finance .cb-next h2 {
+  font-size: 22px;
+}
+
+.connected-finance .cb-next ol {
+  padding-left: 20px;
+}
+
+.connected-finance .cb-discovery address {
+  display: grid;
+  gap: 5px;
+  color: #a7ebd9;
+  margin-top: 18px;
+  font-size: 14px;
+  font-style: normal;
+}
+
+.connected-finance .cb-discovery address a {
+  width: fit-content;
+}
+
+.connected-finance .cb-discovery-sheet {
+  background: #fcfeff;
+  border: 1px solid #cfdee8;
+  border-radius: 15px;
+  padding: clamp(18px, 3vw, 38px);
+  color: #142d48;
+  box-shadow: 0 15px 34px #051f3533;
+}
+
+.connected-finance .cb-discovery-sheet h2 {
+  font-size: clamp(25px, 3.3vw, 36px);
+}
+
+.connected-finance .cb-discovery-sheet > p {
+  margin-top: 7px;
+  color: #436176;
+}
+
+.connected-finance #contact-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.connected-finance #contact-form label {
+  display: grid;
+  align-content: start;
+  gap: 4px;
+  min-width: 0;
+  font-size: 14px;
+  font-weight: 670;
+}
+
+.connected-finance #contact-form small {
+  font-weight: 450;
+}
+
+.connected-finance #contact-form :is(input:not([type="hidden"]), select, textarea) {
+  width: 100%;
+  min-width: 0;
+  min-height: 42px;
+  padding: 7px 9px;
+  border: 1px solid #aac3d5;
+  border-radius: 7px;
+  background: #fff;
+  color: #19354d;
+  font: inherit;
+  font-weight: 450;
+}
+
+.connected-finance #contact-form textarea {
+  resize: vertical;
+}
+
+.connected-finance #contact-form button:disabled {
+  cursor: wait;
+  opacity: .65;
+}
+
+.connected-finance :is(.cb-field-wide, .form-alert) {
+  grid-column: 1 / -1;
+}
+
+.connected-finance .form-alert {
+  padding: 8px 10px;
+  border-radius: 7px;
+  background: #daf4e7;
+  color: #155540;
+}
+
+.connected-finance .alert-danger {
+  background: #fff0ef;
+  color: #812c26;
+}
+
+@media (max-width: 850px) {
+  .connected-finance .cb-midnight-header .cb-main-links {
+    margin-left: 0;
+    justify-content: flex-start;
+  }
+
+  .connected-finance .cb-midnight-header .cb-nav-actions {
+    position: relative;
+  }
+
+  .connected-finance .cb-login-menu {
+    position: static;
+  }
+}
+
+@media (max-width: 690px) {
+  .connected-finance :is(.cb-dashboard-section, .cb-discovery) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 460px) {
+  .connected-finance #contact-form {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (pointer: coarse) {
+  .connected-finance .cb-login-menu :is(summary, a) {
+    min-height: 44px;
+  }
+
+  .connected-finance #contact-form :is(input, select, textarea) {
+    font-size: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .connected-finance :is(.cb-main-links a, .cb-login-menu summary, .cb-login-menu nav a, .cb-nav-contact) {
+    transition: transform .15s ease, background-color .15s ease;
+  }
+
+  .connected-finance :is(.cb-main-links a, .cb-login-menu summary, .cb-login-menu nav a, .cb-nav-contact):hover {
+    transform: translateY(-1px);
+  }
+}

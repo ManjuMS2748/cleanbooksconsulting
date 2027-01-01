@@ -21,12 +21,6 @@
   <link rel="icon" type="image/svg+xml" href="images/cleanbooks-mark.svg">
 
   <link rel="apple-touch-icon" href="images/cleanbooks-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/bootstrap.min.css">
-  <link rel="stylesheet" href="css/aos.min.css">
-  <link rel="stylesheet" href="css/style.css">
 
   <script type="application/ld+json">
   {
@@ -41,187 +35,81 @@
   </script>
 
   <title>Contact | CleanBooks Consulting</title>
+  <link rel="stylesheet" href="css/connected-finance.css">
+  <script src="js/client-login-menu.js" defer></script>
+  <script src="js/main.js" defer></script>
 </head>
-<body>
-
-  <nav class="navbar navbar-expand-lg">
-    <div class="container">
-      <a class="navbar-brand" href="index.html" aria-label="CleanBooks Consulting home">
-        <img class="brand-logo" src="images/cleanbooks-mark.svg" alt="" width="50" height="32"><span>CleanBooks<span class="visually-hidden"> Consulting</span></span>
-      </a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="mainNav">
-        <ul class="navbar-nav ms-auto">
-          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-          <li class="nav-item"><a class="nav-link" href="about-us.html">About Us</a></li>
-          <li class="nav-item"><a class="nav-link" href="index.html#offer">What We Offer</a></li>
-          <li class="nav-item"><a class="nav-link" href="contact-us.html">Contact</a></li>
-          <li class="nav-item"><a class="nav-link portal-login-link" href="https://ap.cleanbooksconsulting.net/login">Payables Hub</a></li>
-          <li class="nav-item"><a class="nav-link portal-login-link" href="https://dashboard.cleanbooksconsulting.net/login">Receivables Hub</a></li>
-        </ul>
-      </div>
+<body class="connected-finance">
+  <header class="cb-nav cb-midnight-header">
+    <a class="cb-brand" href="index.html" aria-label="CleanBooks Consulting home"><img src="images/cleanbooks-mark.svg" alt="" width="38" height="25">CleanBooks</a>
+    <nav class="cb-main-links" aria-label="Main navigation">
+      <a href="index.html#dashboards">Dashboards</a>
+      <a href="services.html">Services</a>
+      <a href="about-us.html">About Us</a>
+    </nav>
+    <div class="cb-nav-actions">
+      <details class="cb-login-menu">
+        <summary>Client Login</summary>
+        <nav aria-label="Client login options">
+          <a href="https://dashboard.cleanbooksconsulting.net/login?layout=compact">Receivables</a>
+          <a href="https://dashboard.cleanbooksconsulting.net/dn-management?entry=team">DN Management</a>
+          <a href="https://ap.cleanbooksconsulting.net/login">Payables</a>
+        </nav>
+      </details>
+      <a class="cb-nav-cta cb-nav-contact" href="contact-us.html" aria-current="page">Contact ↗</a>
     </div>
-  </nav>
-
-  <main>
-    <section class="page-header">
-      <div class="container">
-        <span class="section-label">Discovery Call</span>
-        <h1>Talk to CleanBooks</h1>
-        <p>Tell us where receivables are getting stuck. We will review your AR process and suggest the right tracker, reporting and follow-up structure.</p>
+  </header>
+  <main class="cb-discovery">
+    <section class="cb-discovery-intro">
+      <a class="cb-back" href="index.html">← Back to homepage</a>
+      <p class="cb-kicker">Discovery call</p>
+      <h1>Let’s talk about your books.</h1>
+      <p>Tell us where work gets stuck, from marketplace receivables and debit notes to supplier invoices and accounting.</p>
+      <div class="cb-next">
+        <h2>What we’ll cover</h2>
+        <ol>
+          <li>Review the platforms, teams and invoice volumes involved.</li>
+          <li>Identify where follow-ups, reconciliations or approvals get delayed.</li>
+          <li>Agree on a practical next step for your team.</li>
+        </ol>
       </div>
+      <address>
+        <a href="mailto:manjunathms@cleanbooksconsulting.net">manjunathms@cleanbooksconsulting.net</a>
+        <a href="tel:+919008382748">+91 90083 82748</a>
+      </address>
     </section>
-
-    <section class="section">
-      <div class="container">
-        <div class="row g-5">
-          <div class="col-lg-5" data-aos="fade-right">
-            <span class="section-label">Get In Touch</span>
-            <h2 class="section-title mb-4">Book a receivables review</h2>
-            <p class="section-subtitle">Useful if you are dealing with GRN delays, missing PODs, debit note deductions, payment mapping issues, ageing pressure or unclear outstanding reports.</p>
-
-            <div class="row g-3">
-              <div class="col-12">
-                <div class="contact-info-card d-flex align-items-center gap-3" style="padding: 1.25rem 1.5rem; text-align: left;">
-                  <div class="contact-icon" style="flex-shrink: 0;">@</div>
-                  <div>
-                    <h6>Email</h6>
-                    <a href="mailto:manjunathms@cleanbooksconsulting.net">manjunathms@cleanbooksconsulting.net</a>
-                  </div>
-                </div>
-              </div>
-              <div class="col-12">
-                <div class="contact-info-card d-flex align-items-center gap-3" style="padding: 1.25rem 1.5rem; text-align: left;">
-                  <div class="contact-icon" style="flex-shrink: 0;">Ph</div>
-                  <div>
-                    <h6>Phone / WhatsApp</h6>
-                    <a href="tel:+919008382748">+91 90083 82748</a>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="callout-box mt-4">
-              <h5>What happens next</h5>
-              <p>We review your invoice lifecycle, GRN/POD follow-up process, debit notes, payment mapping and reporting gaps before suggesting the next step.</p>
-            </div>
-          </div>
-
-          <div class="col-lg-7" data-aos="fade-left">
-            <div class="contact-form-wrap">
-              <h3 class="mb-1" style="font-size: 1.4rem; color: var(--primary);">Request a Discovery Call</h3>
-              <p class="mb-4" style="color: var(--text-muted); font-size: 0.95rem;">Share a few details about your invoice volume and AR challenge. We will get back with a practical next step.</p>
-
-              <form id="contact-form" novalidate>
-                <input type="hidden" name="access_key" value="de657b01-85bc-41da-9ab0-a510f5b60293">
-                <input type="hidden" name="subject" value="New Discovery Call Request - CleanBooks Consulting Website">
-                <input type="checkbox" name="botcheck" style="display:none;">
-
-                <div class="row g-3">
-                  <div class="col-sm-6">
-                    <label class="form-label" for="name">Name <span style="color:red;">*</span></label>
-                    <input type="text" class="form-control" id="name" name="name" placeholder="Your name" required>
-                  </div>
-                  <div class="col-sm-6">
-                    <label class="form-label" for="company">Company <span style="color:red;">*</span></label>
-                    <input type="text" class="form-control" id="company" name="company" placeholder="Your company" required>
-                  </div>
-                  <div class="col-sm-6">
-                    <label class="form-label" for="email">Email <span style="color:red;">*</span></label>
-                    <input type="email" class="form-control" id="email" name="email" placeholder="your@email.com" required>
-                  </div>
-                  <div class="col-sm-6">
-                    <label class="form-label" for="phone">Phone <span style="color:red;">*</span></label>
-                    <input type="tel" class="form-control" id="phone" name="phone" placeholder="+91 XXXXX XXXXX" required>
-                  </div>
-                  <div class="col-sm-6">
-                    <label class="form-label" for="business_type">Business Type <span style="color:red;">*</span></label>
-                    <select class="form-control" id="business_type" name="business_type" required>
-                      <option value="">Select business type</option>
-                      <option>D2C</option>
-                      <option>E-commerce</option>
-                      <option>Quick Commerce</option>
-                      <option>Modern Trade</option>
-                      <option>FMCG</option>
-                      <option>Manufacturing</option>
-                      <option>Other</option>
-                    </select>
-                  </div>
-                  <div class="col-sm-6">
-                    <label class="form-label" for="monthly_invoice_volume">Monthly Invoice Volume</label>
-                    <input type="text" class="form-control" id="monthly_invoice_volume" name="monthly_invoice_volume" placeholder="Example: 500 invoices/month">
-                  </div>
-                  <div class="col-12">
-                    <label class="form-label" for="main_challenge">Main Challenge <span style="color:red;">*</span></label>
-                    <select class="form-control" id="main_challenge" name="main_challenge" required>
-                      <option value="">Select main challenge</option>
-                      <option>GRN/POD tracking</option>
-                      <option>Reconciliation</option>
-                      <option>Debit Notes</option>
-                      <option>Outstanding Follow-up</option>
-                      <option>Payment Mapping</option>
-                      <option>AR Dashboard</option>
-                      <option>End-to-end Accounting</option>
-                      <option>Automation</option>
-                    </select>
-                  </div>
-                  <div class="col-12">
-                    <label class="form-label" for="message">Message <span style="color:red;">*</span></label>
-                    <textarea class="form-control" id="message" name="message" rows="5" placeholder="Tell us about GRN/POD gaps, debit notes, outstanding follow-up, payment mapping, reporting needs, or automation requirements." required></textarea>
-                  </div>
-                  <div class="col-12">
-                    <button type="submit" id="submit-btn" class="btn btn-primary w-100" style="padding: 0.8rem;" disabled>Book a Discovery Call</button>
-                  </div>
-                </div>
-              </form>
-
-              <p class="mt-3" style="font-size: 0.82rem; color: var(--text-muted);">
-                Or email directly: <a href="mailto:manjunathms@cleanbooksconsulting.net">manjunathms@cleanbooksconsulting.net</a>
-              </p>
-            </div>
-          </div>
+    <section class="cb-discovery-sheet" aria-labelledby="discovery-heading">
+      <h2 id="discovery-heading">Request a discovery call</h2>
+      <p>Required fields are marked with an asterisk.</p>
+      <form id="contact-form" method="post" action="https://api.web3forms.com/submit">
+        <input type="hidden" name="access_key" value="de657b01-85bc-41da-9ab0-a510f5b60293">
+        <input type="hidden" name="subject" value="New Discovery Call Request - CleanBooks Consulting Website">
+        <input type="checkbox" name="botcheck" hidden tabindex="-1" aria-hidden="true">
+        <label>Name *<input name="name" autocomplete="name" placeholder="Your name" required></label>
+        <label>Company *<input name="company" autocomplete="organization" placeholder="Your company" required></label>
+        <label>Work email *<input name="email" type="email" autocomplete="email" placeholder="name@company.com" required></label>
+        <label>Phone *<input name="phone" type="tel" autocomplete="tel" placeholder="+91" required></label>
+        <label>Business type *
+          <select name="business_type" required>
+            <option value="">Select business type</option><option>D2C</option><option>E-commerce</option><option>Quick commerce</option><option>Modern trade</option><option>FMCG</option><option>Manufacturing</option><option>Other</option>
+          </select>
+        </label>
+        <label><span>Monthly invoice volume <small>(optional)</small></span><input name="monthly_invoice_volume" inputmode="numeric" placeholder="e.g. 500"></label>
+        <label class="cb-field-wide">What would you like help with? *
+          <select name="main_challenge" required>
+            <option value="">Select a priority</option><option>Receivables and POD-to-cash</option><option>Debit notes and transporter recovery</option><option>Warehouse AP and supplier invoices</option><option>Accounting and reconciliation</option><option>Other</option>
+          </select>
+        </label>
+        <label class="cb-field-wide">Tell us a little more *<textarea name="message" rows="3" placeholder="Where does the process get stuck today?" required></textarea></label>
+        <div class="cb-field-wide">
+          <button type="submit" class="cb-primary">Request a discovery call ↗</button>
         </div>
-      </div>
+      </form>
     </section>
   </main>
-
-  <footer>
-    <div class="container">
-      <div class="row g-4">
-        <div class="col-lg-5">
-          <div class="footer-brand">Clean<span>Books</span> Consulting</div>
-          <p class="mt-2">Visibility. Control. Recovery.</p>
-          <p class="mt-1">
-            <a href="mailto:manjunathms@cleanbooksconsulting.net">manjunathms@cleanbooksconsulting.net</a><br>
-            <a href="tel:+919008382748">+91 90083 82748</a>
-          </p>
-        </div>
-        <div class="col-sm-6 col-lg-3 offset-lg-1">
-          <h6>Quick Links</h6>
-          <a href="about-us.html">About Us</a>
-          <a href="index.html#offer">What We Offer</a>
-          <a href="contact-us.html">Contact</a>
-          <a href="https://ap.cleanbooksconsulting.net/login">Payables Hub</a>
-          <a href="https://dashboard.cleanbooksconsulting.net/login">Receivables Hub</a>
-        </div>
-        <div class="col-sm-6 col-lg-3">
-          <h6>Focus Areas</h6>
-          <a href="index.html#offer">AR Management</a>
-          <a href="index.html#offer">GRN and POD Tracking</a>
-          <a href="index.html#offer">Debit Note Reconciliation</a>
-          <a href="index.html#offer">Finance Automation</a>
-        </div>
-      </div>
-      <div class="footer-divider"></div>
-      <p class="footer-copy">CleanBooks Consulting <span id="year"></span>. Revenue assurance, AR operations and finance automation. <span class="footer-legal"><a href="privacy-policy.html">Privacy Policy</a><a href="terms-of-service.html">Terms of Service</a></span></p>
-    </div>
+  <footer class="cb-footer">
+    <div><b>CleanBooks Consulting</b><br><a href="mailto:manjunathms@cleanbooksconsulting.net">manjunathms@cleanbooksconsulting.net</a> · <a href="tel:+919008382748">+91 90083 82748</a></div>
+    <nav aria-label="Footer navigation"><a href="services.html">Services</a><a href="privacy-policy.html">Privacy Policy</a><a href="terms-of-service.html">Terms of Service</a></nav>
   </footer>
-
-  <button id="back-to-top" aria-label="Back to top">&#8679;</button>
-  <script src="js/bootstrap.bundle.min.js"></script>
-  <script src="js/aos.min.js"></script>
-  <script src="js/main.js"></script>
 </body>
 </html>
