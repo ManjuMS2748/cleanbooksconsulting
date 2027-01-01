@@ -3,30 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="CleanBooks Consulting helps D2C brands manage receivables and supports businesses across industries with legacy AR and AP reconciliation, dispute resolution, vendor and customer reconciliation, and practical finance automation.">
+  <meta name="description" content="Live marketplace reconciliation, POD-to-cash tracking, debit note management and AI-assisted warehouse invoice intake for D2C brands.">
   <meta name="keywords" content="D2C AR management, receivables management, vendor reconciliation, customer reconciliation, AR reconciliation, AP reconciliation, dispute resolution, legacy reconciliation cleanup, invoice lifecycle tracking, finance automation">
   <meta name="author" content="CleanBooks Consulting">
 
   <meta property="og:title" content="CleanBooks Consulting | D2C Receivables and AR/AP Reconciliation">
-  <meta property="og:description" content="D2C receivables operations, legacy AR and AP reconciliation, dispute resolution and practical finance automation.">
+  <meta property="og:description" content="Trace D2C receivables from POD to cash, manage debit note recovery and capture supplier invoices with AI-assisted warehouse AP.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://cleanbooksconsulting.net/">
   <meta property="og:image" content="https://cleanbooksconsulting.net/images/og-preview.png">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="CleanBooks Consulting">
-  <meta name="twitter:description" content="Revenue assurance, AR operations and finance automation for modern commerce businesses.">
+  <meta name="twitter:description" content="POD-to-cash reconciliation, debit note management and AI-assisted warehouse AP for D2C brands.">
 
   <link rel="canonical" href="https://cleanbooksconsulting.net/">
   <link rel="icon" type="image/svg+xml" href="images/cleanbooks-mark.svg">
 
   <link rel="apple-touch-icon" href="images/cleanbooks-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/bootstrap.min.css">
-  <link rel="stylesheet" href="css/aos.min.css">
-  <link rel="stylesheet" href="css/style.css">
 
   <script type="application/ld+json">
   {
@@ -43,377 +37,182 @@
   </script>
 
   <title>CleanBooks Consulting | D2C Receivables and AR/AP Reconciliation</title>
+  <link rel="stylesheet" href="css/connected-finance.css">
+  <script src="js/connected-finance.js" defer></script>
 </head>
-<body>
-
-  <nav class="navbar navbar-expand-lg">
-    <div class="container">
-      <a class="navbar-brand" href="index.html" aria-label="CleanBooks Consulting home">
-        <img class="brand-logo" src="images/cleanbooks-mark.svg" alt="" width="50" height="32"><span>CleanBooks<span class="visually-hidden"> Consulting</span></span>
-      </a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="mainNav">
-        <ul class="navbar-nav ms-auto">
-          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-          <li class="nav-item"><a class="nav-link" href="about-us.html">About Us</a></li>
-          <li class="nav-item"><a class="nav-link" href="#offer">What We Offer</a></li>
-          <li class="nav-item"><a class="nav-link" href="contact-us.html">Contact</a></li>
-          <li class="nav-item"><a class="nav-link portal-login-link" href="https://ap.cleanbooksconsulting.net/login">Payables Hub</a></li>
-          <li class="nav-item"><a class="nav-link portal-login-link" href="https://dashboard.cleanbooksconsulting.net/login">Receivables Hub</a></li>
-        </ul>
-      </div>
+<body class="connected-finance">
+  <header class="cb-nav">
+    <a class="cb-brand" href="index.html" aria-label="CleanBooks Consulting home"><img src="images/cleanbooks-mark.svg" alt="" width="38" height="25">CleanBooks</a>
+    <nav aria-label="Main navigation">
+      <a href="#dashboards">Dashboards</a>
+      <a href="#dn-management">DN Management</a>
+      <a href="#payables">Payables Hub</a>
+      <a href="about-us.html">About Us</a>
+    </nav>
+    <div class="cb-nav-actions">
+      <a class="cb-nav-cta" href="https://dashboard.cleanbooksconsulting.net/login">Receivables login</a>
+      <a class="cb-nav-cta" href="https://ap.cleanbooksconsulting.net/login">Payables login</a>
+      <a class="cb-nav-cta cb-nav-contact" href="contact-us.html">Contact ↗</a>
     </div>
-  </nav>
-
-  <main>
-    <section class="modern-hero">
-      <div class="container">
-        <div class="row align-items-center g-5">
-          <div class="col-lg-6" data-aos="fade-right">
-            <span class="badge-pill">D2C Receivables | AR &amp; AP Reconciliation | Automation</span>
-            <h1>Gain <span class="hero-highlight">Visibility</span> Across Receivables, Reconciliations &amp; Finance Operations.</h1>
-            <p>We prioritise invoice-level AR management for D2C brands, while helping businesses across industries clean up legacy customer and vendor balances, resolve AR and AP disputes, and strengthen finance operations using proven reconciliation tools and focused automation.</p>
-            <div class="hero-actions">
-              <a href="contact-us.html" class="btn btn-accent">Book a Discovery Call</a>
-              <a href="#offer" class="btn btn-outline-light">View What We Offer</a>
-            </div>
+  </header>
+  <main id="main">
+    <section class="cb-masthead">
+      <div class="cb-hero-copy">
+        <p class="cb-kicker">
+          <span></span> Finance operations for D2C and consumer brands</p>
+        <h1>Clean books.<br>Trusted numbers.<br><em>Better decisions.</em></h1>
+        <p class="cb-lead"><strong>Live reconciliation between your books and marketplace data.</strong> We combine platform accounting expertise with tools that help your teams resolve deductions, fix process gaps and make the numbers useful to leadership.</p>
+        <p class="cb-ap-note"><a href="#payables">Also on the warehouse floor</a> · AI-assisted supplier invoice capture and review.</p>
+        <div class="cb-ctas"><a class="cb-primary" href="contact-us.html">Discuss your books ↗</a><a class="cb-secondary" href="#dashboards">Explore the dashboards ↓</a>
+        </div>
+      </div>
+      <div id="dashboards" class="cb-tour" data-frames="lifecycle pod grn debit dn-edit dn-view payments intake review register" aria-label="Receivables to Payables">
+        <figure class="cb-display">
+          <div class="cb-display-head">
+            <span>Receivables to Payables</span>
+            <small data-phase>AR · Sample data</small>
           </div>
-          <div class="col-lg-6" data-aos="fade-left">
-            <div class="demo-switcher" role="tablist" aria-label="Dashboard demo">
-              <button class="demo-tab active" type="button" data-demo-tab="receivables" aria-selected="true">D2C Receivables</button>
-              <button class="demo-tab" type="button" data-demo-tab="reconciliation" aria-selected="false">AR / AP Reconciliation</button>
-            </div>
-            <div class="dashboard-mockup hero-dashboard demo-panel active" data-demo-panel="receivables">
-              <div class="mockup-header">
-                <div>
-                  <span>Invoice Lifecycle Dashboard</span>
-                  <strong>Where is the cash stuck?</strong>
-                </div>
-                <div class="mockup-filter-row">
-                  <span>Month: All</span>
-                  <span>Partner: All</span>
-                </div>
-              </div>
-              <div class="metric-grid">
-                <div class="metric-main"><span>Total Outstanding</span><strong>Rs 61.4 L</strong></div>
-                <div class="metric-alert"><span>Overdue Outstanding</span><strong>Rs 24.1 L</strong></div>
-                <div class="metric-success"><span>GRN Pending Value</span><strong>Rs 18.2 L</strong></div>
-                <div class="metric-critical"><span>Debit Note Value</span><strong>Rs 7.8 L</strong></div>
-                <div class="metric-alert"><span>Overdue Invoices</span><strong>48</strong></div>
-                <div class="metric-success"><span>GRN Pending Invoices</span><strong>31</strong></div>
-              </div>
-              <div class="mini-table">
-                <div class="mini-table-row demo-detail-row mini-table-head">
-                  <span>Partner</span><span>Outstanding</span><span>Key Blocker</span><span>Priority</span>
-                </div>
-                <div class="mini-table-row demo-detail-row">
-                  <span>Blinkit</span><strong>Rs 18.2 L</strong><span>GRN pending</span><span class="status-chip critical">Critical</span>
-                </div>
-                <div class="mini-table-row demo-detail-row">
-                  <span>Amazon</span><strong>Rs 12.6 L</strong><span>Debit note review</span><span class="status-chip high">High</span>
-                </div>
-                <div class="mini-table-row demo-detail-row">
-                  <span>Zepto</span><strong>Rs 9.4 L</strong><span>Overdue collection</span><span class="status-chip medium">Medium</span>
-                </div>
-              </div>
-            </div>
-            <div class="dashboard-mockup hero-dashboard demo-panel" data-demo-panel="reconciliation" hidden>
-              <div class="mockup-header">
-                <div><span>AR &amp; AP Dispute Resolution Dashboard</span><strong>Where is resolution getting blocked?</strong></div>
-                <div class="mockup-filter-row"><span>Period: All</span><span>Case Type: All</span></div>
-              </div>
-              <div class="metric-grid">
-                <div class="metric-main"><span>Open Items</span><strong>&#8377;3.2 Cr</strong></div>
-                <div class="metric-success"><span>Resolved This Month</span><strong>&#8377;85 L</strong></div>
-                <div class="metric-alert"><span>Open for Internal Action</span><strong>&#8377;1.45 Cr</strong></div>
-                <div class="metric-critical"><span>Open for External Action</span><strong>&#8377;1.75 Cr</strong></div>
-                <div class="metric-alert"><span>Pending Overall</span><strong>18%</strong></div>
-                <div class="metric-critical"><span>90+ Days Open</span><strong>&#8377;74 L</strong></div>
-              </div>
-              <div class="mini-table">
-                <div class="mini-table-row dispute-breakdown-row mini-table-head"><span>Open Item Type</span><span>Open Value</span><span>Share</span><span>Primary Action</span></div>
-                <div class="mini-table-row dispute-breakdown-row"><span>Invoice Related</span><strong>&#8377;1.20 Cr</strong><span>37.5%</span><span class="action-text">Validate invoice and receipt</span></div>
-                <div class="mini-table-row dispute-breakdown-row"><span>Debit Notes</span><strong>&#8377;82 L</strong><span>25.6%</span><span class="action-text">Review deduction support</span></div>
-                <div class="mini-table-row dispute-breakdown-row"><span>Payment Related</span><strong>&#8377;68 L</strong><span>21.3%</span><span class="action-text">Map receipts and claims</span></div>
-                <div class="mini-table-row dispute-breakdown-row"><span>TDS Related</span><strong>&#8377;34 L</strong><span>10.6%</span><span class="action-text">Validate certificates</span></div>
-                <div class="mini-table-row dispute-breakdown-row"><span>Other Exceptions</span><strong>&#8377;16 L</strong><span>5.0%</span><span class="action-text">Assign owner and resolve</span></div>
-              </div>
-            </div>
+          <div class="cb-frame"><img width="1100" height="620" fetchpriority="high" decoding="async" src="images/connected-finance/lifecycle.webp" alt="Invoice lifecycle screenshot with sample data">
           </div>
+          <figcaption class="cb-screen-copy"><b>Invoice lifecycle</b>
+            <span>Trace each invoice from sales through delivery, returns, settlement and bank credit.</span></figcaption>
+          <div class="cb-bar" aria-hidden="true">
+            <span></span>
+          </div>
+        </figure>
+        <div class="cb-controls" hidden>
+          <label>Screen
+            <select aria-label="Choose a dashboard">
+              <optgroup label="Receivables">
+                <option value="lifecycle">Invoice lifecycle</option>
+                <option value="pod">POD Tracker</option>
+                <option value="grn">GRN Tracker</option>
+                <option value="debit">Debit Notes</option>
+                <option value="dn-edit">DN Warehouse Editor</option>
+                <option value="dn-view">DN Management Viewer</option>
+                <option value="payments">Payments & bank match</option>
+              </optgroup>
+              <optgroup label="Payables">
+                <option value="intake">Warehouse invoice intake</option>
+                <option value="review">AI extraction review</option>
+                <option value="register">AP Purchase Register</option>
+              </optgroup>
+            </select>
+          </label>
+          <button type="button" data-pick="dn-edit">DN demo</button>
+          <button type="button" data-pick="intake">AP demo</button>
+          <button type="button" aria-label="Pause dashboard rotation" data-play>Pause</button>
         </div>
       </div>
     </section>
-
-    <section class="section problem-section">
-      <div class="container">
-        <div class="text-center mb-5" data-aos="fade-up">
-          <span class="section-label">The Problem</span>
-          <h2 class="section-title">Cash and balances get stuck when finance operations are fragmented.</h2>
-          <p class="section-subtitle">D2C teams need invoice-level receivables control. Growing businesses also need a reliable way to clear historical AR/AP exceptions and resolve disputed balances.</p>
+    <section class="cb-channel-rail"><strong>Marketplace reconciliation</strong>
+      <ul>
+        <li>Amazon</li>
+        <li>Blinkit</li>
+        <li>Swiggy Instamart</li>
+        <li>Zepto</li>
+        <li>BigBasket</li>
+        <li>Flipkart</li>
+        <li>Reliance</li>
+      </ul>
+    </section>
+    <section id="solutions" class="cb-section cb-rails">
+      <div>
+        <p class="cb-kicker">Receivables and process improvement</p>
+        <h2>Every number has a source. Every exception needs an owner.</h2>
+        <p>Across POD, GRN, debit notes and settlements, CleanBooks traces differences back to the invoice and tests the rules against marketplace source files. CFOs and CEOs can see which figures are confirmed, where the numbers diverge and what their teams can change.</p>
+      </div>
+      <div class="cb-points">
+        <p><b>Bring the evidence together</b><br>Sales register, marketplace reports, proofs and bank credits in one reconciliation.</p>
+        <p><b>Fix recurring issues</b><br>Catch repeat handoff gaps in warehouse, dispatch, commercial and Finance before month-end.</p>
+      </div>
+    </section>
+    <section id="dn-management" class="cb-section cb-dn-block">
+      <div>
+        <p class="cb-kicker">DN Management and transporter recovery</p>
+        <h2>Give every debit note an owner.</h2>
+        <p>Warehouse editors verify purchase returns and returns to vendor at SKU level. Management sees the reason, responsible party, verification status and value. Finance gets the evidence and the verified quantities for accounting.</p>
+        <div class="cb-dn-actions" hidden>
+          <button type="button" data-jump="dn-edit">Warehouse editor ↗</button>
+          <button type="button" data-jump="dn-view">Management viewer ↗</button>
         </div>
-        <div class="row g-4">
-          <div class="col-md-6 col-lg-3" data-aos="fade-up">
-            <div class="insight-card">
-              <h4>GRNs are delayed or missing</h4>
-              <p>Invoices get stuck because GRN status is not tracked properly across partners and warehouses.</p>
-            </div>
+      </div>
+      <aside class="cb-recovery">
+        <h3>Pass the debit to the responsible transporter where the evidence supports it.</h3>
+        <ol>
+          <li>Link the invoice, transport details and delivery or return evidence.</li>
+          <li>Assign the shortfall or damage to the responsible vendor and review the proposed debit.</li>
+          <li>Share the approved debit, then track the amount accounted for and recovered.</li>
+        </ol>
+      </aside>
+    </section>
+    <section id="payables" class="cb-section cb-ap-block">
+      <div class="cb-ap-copy">
+        <p class="cb-kicker">Payables Hub · AI-assisted warehouse invoice intake</p>
+        <h2>Capture supplier invoices where they arrive.</h2>
+        <p>Start at the receiving point. The warehouse uploads the supplier invoice with the vendor and billing location. AI reads invoice, tax and total fields for review, while Finance checks exceptions and reconciles against the purchase register before accounting.</p>
+        <p class="cb-ap-benefit"><strong>Lower the cost of invoice handling.</strong> Reduce routine rekeying, keep the original document with the entry and focus Finance time on exceptions.</p>
+        <ol class="cb-ap-flow">
+          <li>Capture at warehouse</li>
+          <li>Check AI-extracted details</li>
+          <li>Match and account</li>
+        </ol>
+      </div>
+      <div id="ap-tour" class="cb-tour" data-frames="intake review register" aria-label="Warehouse AP walkthrough">
+        <figure class="cb-display">
+          <div class="cb-display-head">
+            <span>Warehouse AP walkthrough</span>
+            <small data-phase>AP · Sample data</small>
           </div>
-          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="80">
-            <div class="insight-card">
-              <h4>Overdue follow-ups lack ownership</h4>
-              <p>Collections remain pending because ageing, escalation and partner follow-up actions are not assigned clearly.</p>
-            </div>
+          <div class="cb-frame"><img width="1100" height="620" loading="lazy" decoding="async" src="images/connected-finance/intake.webp" alt="Warehouse invoice intake screenshot with sample data">
           </div>
-          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="160">
-            <div class="insight-card">
-              <h4>Debit notes are unclear</h4>
-              <p>Deductions are booked without proper visibility into invoice-level reasons and recoverability.</p>
-            </div>
+          <figcaption class="cb-screen-copy"><b>Warehouse invoice intake</b>
+            <span>Choose the vendor and billing location, then upload or scan the supplier invoice.</span></figcaption>
+          <div class="cb-bar" aria-hidden="true">
+            <span></span>
           </div>
-          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="240">
-            <div class="insight-card">
-              <h4>Legacy AR/AP remains unresolved</h4>
-              <p>Old customer and vendor balances remain open when matching, ownership and dispute resolution are not managed systematically.</p>
-            </div>
-          </div>
+        </figure>
+        <div class="cb-controls" hidden>
+          <button type="button" data-pick="intake" aria-pressed="true">Warehouse invoice intake</button>
+          <button type="button" data-pick="review" aria-pressed="false">AI extraction review</button>
+          <button type="button" data-pick="register" aria-pressed="false">AP Purchase Register</button>
+          <button type="button" aria-label="Pause dashboard rotation" data-play>Pause</button>
         </div>
       </div>
     </section>
-
-    <section class="section section-light" id="offer">
-      <div class="container">
-        <div class="text-center mb-5" data-aos="fade-up">
-          <span class="section-label">What We Offer</span>
-          <h2 class="section-title">Solutions, dashboards, and a proven process — in one place</h2>
-          <p class="section-subtitle">From invoice-level receivables operations to legacy reconciliation cleanup, tracked through five purpose-built dashboards and delivered through a structured five-step process.</p>
-        </div>
-
-        <div class="offer-tabs" role="tablist" aria-label="What we offer" data-aos="fade-up">
-          <button class="offer-tab active" type="button" data-offer-tab="solutions" aria-selected="true">Solutions</button>
-          <button class="offer-tab" type="button" data-offer-tab="dashboards" aria-selected="false">Dashboards</button>
-          <button class="offer-tab" type="button" data-offer-tab="process" aria-selected="false">Process</button>
-        </div>
-
-        <div class="offer-panel active" data-offer-panel="solutions">
-          <div class="row g-4">
-            <div class="col-md-6">
-              <div class="solution-card">
-                <span class="solution-priority">Primary focus</span>
-                <h4>D2C Receivables Operations &amp; Invoice Lifecycle</h4>
-                <ul>
-                  <li>Invoice-wise GRN tracking</li>
-                  <li>POD upload and document tracking</li>
-                  <li>Debit note monitoring</li>
-                  <li>Payment status tracking</li>
-                  <li>Outstanding and ageing reports</li>
-                  <li>Partner-wise follow-up and collection ownership</li>
-                  <li>CFO-ready cash blocker dashboards</li>
-                </ul>
-              </div>
-            </div>
-            <div class="col-md-6">
-              <div class="solution-card">
-                <h4>Legacy AR &amp; AP Reconciliation Cleanup</h4>
-                <ul>
-                  <li>Customer and vendor ledger reconciliation</li>
-                  <li>Statement and transaction-level matching</li>
-                  <li>Historical balance and opening-position cleanup</li>
-                  <li>Unapplied payment and credit-note mapping</li>
-                  <li>Exception identification and categorisation</li>
-                  <li>Reconciliation annexures and sign-off support</li>
-                </ul>
-              </div>
-            </div>
-            <div class="col-md-6">
-              <div class="solution-card">
-                <h4>AR &amp; AP Dispute Resolution</h4>
-                <ul>
-                  <li>Customer deduction and short-payment analysis</li>
-                  <li>Vendor debit and credit-note disputes</li>
-                  <li>Supporting-document validation</li>
-                  <li>Root-cause and ownership tracking</li>
-                  <li>Ageing, escalation and resolution monitoring</li>
-                  <li>Management dashboards for open disputes</li>
-                </ul>
-              </div>
-            </div>
-            <div class="col-md-6">
-              <div class="solution-card">
-                <h4>Reconciliation Technology &amp; Practical Automation</h4>
-                <ul>
-                  <li>Proven transaction-matching and reconciliation tools</li>
-                  <li>Invoice lifecycle and document workflows</li>
-                  <li>Exception and dispute dashboards</li>
-                  <li>Automated data validation and reporting</li>
-                  <li>Targeted workflow automation</li>
-                  <li>Custom internal finance tools where they add impact</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="offer-panel" data-offer-panel="dashboards" hidden>
-          <div class="row g-4">
-            <div class="col-md-6 col-lg-4">
-              <div class="dashboard-offer-card">
-                <span class="dashboard-offer-icon"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2.5h6l3 3v12a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-14a1 1 0 0 1 1-1Z" /><path d="M12 2.5v3h3" /><path d="M7.2 11h5.6M7.2 13.6h5.6" /></svg></span>
-                <h4>POD &amp; Delivery Status</h4>
-                <p>Track proof-of-delivery per invoice, by partner, so nothing slips through unresolved.</p>
-              </div>
-            </div>
-            <div class="col-md-6 col-lg-4">
-              <div class="dashboard-offer-card">
-                <span class="dashboard-offer-icon"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 2.5H16a1 1 0 0 1 1 1v5.5a1 1 0 0 1-.3.7l-7.5 7.5a1 1 0 0 1-1.4 0l-6-6a1 1 0 0 1 0-1.4L9.3 2.8a1 1 0 0 1 .7-.3Z" /><circle cx="13.2" cy="6.8" r="1.1" /></svg></span>
-                <h4>Marketplace Reconciliation</h4>
-                <p>Match gross sales, marketplace fees, and net payable — order by order.</p>
-              </div>
-            </div>
-            <div class="col-md-6 col-lg-4">
-              <div class="dashboard-offer-card">
-                <span class="dashboard-offer-icon"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2.6h10v14.8l-2-1.3-1.5 1.3-1.5-1.3-1.5 1.3L7 16.1l-2 1.3V2.6Z" /><path d="M7.3 6.5h5.4M7.3 9.3h5.4M7.3 12.1h3.4" /></svg></span>
-                <h4>Invoice &amp; Payment Ledger</h4>
-                <p>See every invoice's status — open, paid, or overdue — in one place.</p>
-              </div>
-            </div>
-            <div class="col-md-6 col-lg-4">
-              <div class="dashboard-offer-card">
-                <span class="dashboard-offer-icon"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2.6 17 6.3v7.4L10 17.4l-7-3.7V6.3L10 2.6Z" /><path d="M3.3 6.4 10 10l6.7-3.6M10 10v7.4" /></svg></span>
-                <h4>Returns &amp; Chargebacks</h4>
-                <p>Monitor returns and RTOs before they quietly erode your margins.</p>
-              </div>
-            </div>
-            <div class="col-md-6 col-lg-4">
-              <div class="dashboard-offer-card">
-                <span class="dashboard-offer-icon"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 5.8A1.8 1.8 0 0 1 4.3 4h9.4a1.8 1.8 0 0 1 1.8 1.8V6H4.3a1.8 1.8 0 0 0 0 3.6H16v5.6a1.8 1.8 0 0 1-1.8 1.8H4.3a1.8 1.8 0 0 1-1.8-1.8V5.8Z" /><path d="M13.3 11.3h1.2" /></svg></span>
-                <h4>Cash Flow Summary</h4>
-                <p>Understand inflow, outflow, and net cash position at a glance.</p>
-              </div>
-            </div>
-            <div class="col-md-6 col-lg-4">
-              <a href="https://dashboard.cleanbooksconsulting.net/login" class="dashboard-offer-card dashboard-offer-cta">
-                <span class="dashboard-offer-icon dashboard-offer-icon-accent"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M11 3.5H5.5a1 1 0 0 0-1 1v11a1 1 0 0 0 1 1H14a1 1 0 0 0 1-1v-5.5" /><path d="M9.5 10.5 16.5 3.5" /><path d="M12.5 3.5h4v4" /></svg></span>
-                <h4>See them live</h4>
-                <p>All five dashboards, with your own data — sign in to Receivables Hub.</p>
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <div class="offer-panel" data-offer-panel="process" hidden>
-          <div class="process-grid">
-            <div class="process-step"><span>01</span><h4>Diagnose</h4><p>We understand current receivable gaps, partner issues and reporting structure.</p></div>
-            <div class="process-step"><span>02</span><h4>Clean Up</h4><p>We reconcile historical invoices, payments, debit notes and open balances.</p></div>
-            <div class="process-step"><span>03</span><h4>Track</h4><p>We set up invoice-level tracking for GRN, POD, DN, payment and ageing.</p></div>
-            <div class="process-step"><span>04</span><h4>Report</h4><p>We provide weekly actionable reports and dashboards for finance teams and management.</p></div>
-            <div class="process-step"><span>05</span><h4>Automate</h4><p>We build simple tools and workflows to reduce manual follow-up and improve visibility.</p></div>
-          </div>
-        </div>
+    <section id="offer" class="cb-section cb-services">
+      <div>
+        <p class="cb-kicker">Managed accounting and reconciliation</p>
+        <h2>Tools and a team that help close the exceptions.</h2>
+        <p>We combine automated matching with hands-on review, follow-up and controls. Leadership gets traceable numbers for decisions, and teams get a clear next action.</p>
       </div>
+      <dl>
+        <div>
+          <dt>Marketplace reconciliation</dt>
+          <dd>Sales, returns, debit notes, settlement advice and bank credits matched back to invoices.</dd>
+        </div>
+        <div>
+          <dt>Accounting and month-end support</dt>
+          <dd>Reconciled schedules, booking support and an auditable record of open items.</dd>
+        </div>
+        <div>
+          <dt>Finance process improvement</dt>
+          <dd>Bring warehouse and Finance together around SKU verification and accountable handoffs. Use recurring reasons to decide which controls to improve.</dd>
+        </div>
+      </dl>
     </section>
-
-    <section class="section">
-      <div class="container">
-        <div class="row g-5">
-          <div class="col-lg-6" data-aos="fade-right">
-            <span class="section-label">Industries</span>
-            <h2 class="section-title">Built for businesses selling through multiple channels</h2>
-            <div class="tag-grid">
-              <span>D2C Brands</span>
-              <span>E-commerce Sellers</span>
-              <span>Quick Commerce Vendors</span>
-              <span>Modern Trade Suppliers</span>
-              <span>FMCG Businesses</span>
-              <span>Manufacturing Businesses</span>
-              <span>B2B Distribution Businesses</span>
-            </div>
-          </div>
-          <div class="col-lg-6" data-aos="fade-left">
-            <span class="section-label">Why CleanBooks</span>
-            <h2 class="section-title">Why teams choose CleanBooks</h2>
-            <ul class="check-list">
-              <li>Invoice-level visibility instead of high-level reports</li>
-              <li>Practical AR execution, not just advisory</li>
-              <li>Experience with e-commerce, quick commerce and modern trade partners</li>
-              <li>Reconciliation plus follow-up ownership</li>
-              <li>Dashboards and automation where required</li>
-              <li>Focus on cash recovery and control</li>
-            </ul>
-          </div>
-        </div>
+    <section id="talk" class="cb-section cb-footer-cta">
+      <div>
+        <p class="cb-kicker">Start with the numbers you rely on</p>
+        <h2>Build a finance process that can scale with you.</h2>
+        <p>Start with the platforms and warehouses that matter most. We’ll trace a sample through the books and agree what to fix first.</p>
       </div>
-    </section>
-
-    <section class="section section-light">
-      <div class="container">
-        <div class="text-center mb-5" data-aos="fade-up">
-          <span class="section-label">Deliverables</span>
-          <h2 class="section-title">What you get</h2>
-        </div>
-        <div class="deliverable-grid" data-aos="fade-up">
-          <span>Invoice Lifecycle Tracker</span>
-          <span>Dispute Resolution Dashboard</span>
-          <span>GRN Pending Report</span>
-          <span>POD Pending Report</span>
-          <span>Debit Note Summary</span>
-          <span>Partner-wise Outstanding Report</span>
-          <span>Ageing Report</span>
-          <span>Weekly CFO Summary</span>
-          <span>Reconciliation Annexures</span>
-          <span>Dashboard Access</span>
-        </div>
-      </div>
-    </section>
-
-    <section class="cta-banner modern-cta" data-aos="fade-up">
-      <div class="container">
-        <h2>Want better control over receivables?</h2>
-        <p>Let us review your current AR process and show where your cash is getting blocked.</p>
-        <div class="cta-actions">
-          <a href="contact-us.html" class="btn">Book a Discovery Call</a>
-          <a href="contact-us.html" class="btn btn-ghost">Request Sample Tracker</a>
-        </div>
-      </div>
+      <a class="cb-primary" href="contact-us.html">Talk to CleanBooks ↗</a>
     </section>
   </main>
-
-  <footer>
-    <div class="container">
-      <div class="row g-4">
-        <div class="col-lg-5">
-          <div class="footer-brand">Clean<span>Books</span> Consulting</div>
-          <p class="mt-2">Visibility. Control. Recovery.</p>
-          <p class="mt-1">
-            <a href="mailto:manjunathms@cleanbooksconsulting.net">manjunathms@cleanbooksconsulting.net</a><br>
-            <a href="tel:+919008382748">+91 90083 82748</a>
-          </p>
-        </div>
-        <div class="col-sm-6 col-lg-3 offset-lg-1">
-          <h6>Quick Links</h6>
-          <a href="about-us.html">About Us</a>
-          <a href="#offer">What We Offer</a>
-          <a href="contact-us.html">Contact</a>
-          <a href="https://ap.cleanbooksconsulting.net/login">Payables Hub</a>
-          <a href="https://dashboard.cleanbooksconsulting.net/login">Receivables Hub</a>
-        </div>
-        <div class="col-sm-6 col-lg-3">
-          <h6>Focus Areas</h6>
-          <a href="#offer">D2C AR Management</a>
-          <a href="#offer">AR &amp; AP Reconciliation</a>
-          <a href="#offer">Dispute Resolution</a>
-          <a href="#offer">Finance Automation</a>
-        </div>
-      </div>
-      <div class="footer-divider"></div>
-      <p class="footer-copy">CleanBooks Consulting <span id="year"></span>. Revenue assurance, AR operations and finance automation. <span class="footer-legal"><a href="privacy-policy.html">Privacy Policy</a><a href="terms-of-service.html">Terms of Service</a></span></p>
-    </div>
+  <footer class="cb-footer">
+    <div><b>CleanBooks Consulting</b><br><a href="mailto:manjunathms@cleanbooksconsulting.net">manjunathms@cleanbooksconsulting.net</a> · <a href="tel:+919008382748">+91 90083 82748</a></div>
+    <nav aria-label="Footer navigation"><a href="services.html">Services</a><a href="privacy-policy.html">Privacy Policy</a><a href="terms-of-service.html">Terms of Service</a></nav>
   </footer>
-
-  <button id="back-to-top" aria-label="Back to top">&#8679;</button>
-  <script src="js/bootstrap.bundle.min.js"></script>
-  <script src="js/aos.min.js"></script>
-  <script src="js/main.js"></script>
 </body>
 </html>
