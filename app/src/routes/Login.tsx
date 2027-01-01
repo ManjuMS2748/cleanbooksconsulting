@@ -30,7 +30,7 @@ export function Login() {
   return (
     <div className="auth-page">
       <div className="auth-brand">
-        <span className="auth-mark">CB</span>
+        <span className="auth-mark cb-midnight-mark" aria-hidden="true"></span>
         <div className="auth-brand-text">
           <span className="auth-brand-name">CleanBooks</span>
           <span className="auth-brand-tag">Portal</span>

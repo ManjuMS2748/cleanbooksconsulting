@@ -32,7 +32,7 @@ export function DashboardShell() {
     <div className="dash-shell">
       <aside className="dash-sidebar">
         <div className="dash-sidebar-brand">
-          <span className="dash-brand-mark">CB</span>
+          <span className="dash-brand-mark cb-midnight-mark" aria-hidden="true"></span>
           <div className="dash-brand-name">CleanBooks</div>
         </div>
 

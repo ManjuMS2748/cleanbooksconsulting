@@ -11,7 +11,7 @@ export function Layout({ children }: { children: ReactNode }) {
     <div className="shell">
       <header className="topbar">
         <Link to="/admin" className="brand">
-          <span className="topbar-mark">CB</span>
+          <span className="topbar-mark cb-midnight-mark" aria-hidden="true"></span>
           CleanBooks
         </Link>
         <nav className="topnav">

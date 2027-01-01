@@ -1309,3 +1309,8 @@ tbody tr {
     padding: 20px;
   }
 }
+
+.cb-midnight-mark {
+  background: url("/cleanbooks-mark.svg") center / 85% auto no-repeat;
+  box-shadow: none;
+}
